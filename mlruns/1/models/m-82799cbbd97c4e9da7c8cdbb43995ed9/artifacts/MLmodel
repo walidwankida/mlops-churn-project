@@ -1,0 +1,38 @@
+artifact_path: file:C:/Users/driss/OneDrive/Bureau/mlops/mlops-churn-project/mlruns/1/models/m-82799cbbd97c4e9da7c8cdbb43995ed9/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-82799cbbd97c4e9da7c8cdbb43995ed9
+model_size_bytes: 3090423
+model_uuid: m-82799cbbd97c4e9da7c8cdbb43995ed9
+prompts: null
+run_id: 52dd3e3b3fd04099bc8a393233514f77
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "anciennete_mois", "required": true}, {"type":
+    "double", "name": "facture_mensuelle", "required": true}, {"type": "long", "name":
+    "appels_sav", "required": true}, {"type": "string", "name": "type_contrat", "required":
+    true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-01 08:06:09.399533'
