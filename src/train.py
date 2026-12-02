@@ -103,10 +103,9 @@ def main():
         signature = infer_signature(X_train, pipeline.predict(X_train))
         mlflow.sklearn.log_model(
             sk_model=pipeline,
-            name="model",
+            artifact_path="model",
             signature=signature,
-            input_example=X_train.iloc[:3],
-            skops_trusted_types=["sklearn.tree._tree.Tree"],
+            input_example=X_train.iloc[:3]
         )
 
 
